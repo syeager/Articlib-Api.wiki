@@ -9,6 +9,7 @@
 ## Containers
 * Docker HUB
 * Docker Compose
+* Docker Desktop
 
 ## SVC
 * Git
