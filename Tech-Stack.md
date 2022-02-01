@@ -9,11 +9,14 @@
 * MySQL
 
 ## Message Broker
-* Kafka
-* Kafka UI
+* RabbitMQ
 
 ## Logs & Metrics
 * Prometheus
 * Promtail
 * Loki
 * Grafana
+
+## Feature Flags
+* Unleash
+  * Postgres
