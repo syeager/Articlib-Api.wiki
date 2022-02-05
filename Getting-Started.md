@@ -2,8 +2,7 @@
 
 ## Software to install
 1. [Visual Studio 2022](https://visualstudio.microsoft.com/downloads/)
-  1. ASP.NET and web development
-
+    1. Include the plugin "ASP.NET and web development"
 1. [WSL2](https://docs.microsoft.com/en-us/windows/wsl/install)
 1. [VS Code](https://code.visualstudio.com/download)
 
